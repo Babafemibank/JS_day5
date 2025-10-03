@@ -4,42 +4,32 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h1>Hello Javascript DOM!</h1>
-    <p id="change">Colour Changer</p>
-    <input type="color" name="color" id="select_color" value="#ffff00" />
-    <button onclick="changeColor()">Change text color</button><br />
-    <input type="color" name="color" id="select_bgcolor" value="#ffff00" />
-    <button onclick="changeBgColor()">Change Background Color</button
-    ><br /><br /><br />
-    <textarea
-      name="texts"
-      id="text_count"
-      style="width: 300px; height: 150px; padding: 0.5rem"
-    ></textarea>
-    <p id="displayLength"><span id="flagLength"></span></p>
-
-    <div class="">
-        <p>Simple Login Form </p>
-      <p id="message"></p>
-      <form action="" id="mainForm">
-        <input
-          type="text"
-          name="username"
-          id="username"
-          placeholder="username"
-        /><br /><br />
-        <input
-          type="password"
-          name="password"
-          id="password"
-          placeholder="Password"
-        /><br /><br />
-        <button type="submit">submit</button>
-      </form>
+    <div class="img_container">
+      <div class="item"><img src="img1.jpg" alt="" srcset="" /></div>
+      <div class="item"><img src="img2.jpg" alt="" srcset="" /></div>
+      <div class="item"><img src="img3.jpg" alt="" srcset="" /></div>
+      <div class="item"><img src="img4.jpg" alt="" srcset="" /></div>
+      <div class="item"><img src="img5.jpg" alt="" srcset="" /></div>
     </div>
+    <div class="button">
+    <button onclick="pauseSlider()">Pause</button>
+     <button onclick="resumeSlider()">Resume</button>
+      <button onclick="resetSlider()">Reset</button></div>
 
+
+
+      <section>
+        <p id="text"></p>
+  <button onclick="startTyping()">Restart</button>
+      </section>
+
+    <section class="text_area">
+        <textarea name="texts" id="text_area"></textarea>
+        <p id="time"></p>
+    </section>
     <script src="script.js"></script>
   </body>
 </html>
